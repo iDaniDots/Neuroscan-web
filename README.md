@@ -2,7 +2,7 @@
 
 Sitio web informativo desarrollado para presentar un proyecto de ingeniería enfocado en el procesamiento de tomografías computarizadas y la clasificación automatizada de nódulos pulmonares mediante técnicas de visión artificial.
 
-🔗 **Demo en vivo:** [Ver sitio en GitHub Pages](https://idanidots.github.io/Pagina-web/)
+🔗 **Demo en vivo:** [Ver sitio en GitHub Pages](https://idanidots.github.io/Neuroscan-web/)
 
 ## ✨ Contenido del sitio
 * **Inicio y Planteamiento:** Contexto clínico y justificación para automatizar el diagnóstico.
